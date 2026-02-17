@@ -1,0 +1,20 @@
+{
+  "name": "assetflux-demo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start": "react-native start",
+    "ios": "react-native run-ios",
+    "android": "react-native run-android"
+  },
+  "dependencies": {
+    "@assetflux.io/react-native": "^1.0.0",
+    "@react-native-async-storage/async-storage": "^2.1.0",
+    "react": "19.0.0",
+    "react-native": "0.78.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "typescript": "~5.7.0"
+  }
+}
